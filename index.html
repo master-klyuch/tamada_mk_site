@@ -1,0 +1,447 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Марат Каримов | Ведущий мероприятий</title>
+    <meta name="description" content="Марат Каримов — профессиональный ведущий мероприятий. Свадьбы, юбилеи, корпоративы, концерты. Премиальный стиль, живой юмор и индивидуальный подход.">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Icons (Lucide via CDN) -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Floating Buttons -->
+    <div class="floating-controls">
+        <a href="https://wa.me/87057568686" class="float-btn whatsapp" target="_blank" aria-label="WhatsApp">
+            <i data-lucide="message-circle"></i>
+        </a>
+        <a href="https://www.instagram.com/karimov__marat?igsh=cDUxMzl4YXU5YmU5&utm_source=qr" class="float-btn instagram" target="_blank" aria-label="Instagram">
+            <i data-lucide="instagram"></i>
+        </a>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="#" class="logo">МАРАТ<span>КАРИМОВ</span></a>
+            <div class="nav-links">
+                <a href="#about">О ведущем</a>
+                <a href="#services">Услуги</a>
+                <a href="#formats">Форматы</a>
+                <a href="#ethno">Этно-блок</a>
+                <a href="#gallery">Галерея</a>
+                <a href="#reviews">Отзывы</a>
+                <a href="#contact" class="nav-cta">Связаться</a>
+            </div>
+            <button class="mobile-menu-btn" aria-label="Меню">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="video-background">
+            <!-- Fallback Image -->
+            <img src="https://images.unsplash.com/photo-1511795409834-ef04bbd61622?auto=format&fit=crop&q=80&w=2000" alt="Марат Каримов" class="video-fallback">
+            <!-- Video tag (will be filled by user video) -->
+            <video autoplay muted loop playsinline id="heroVideo">
+                <source src="hero-video.mp4" type="video/mp4">
+            </video>
+            <div class="overlay"></div>
+        </div>
+        
+        <div class="hero-content">
+            <h1 class="fade-up">Марат Каримов</h1>
+            <p class="subtitle fade-up delay-1">ведущий мероприятий</p>
+            <h2 class="hero-tagline fade-up delay-2">Веду с чувством такта, стиля и юмора</h2>
+            <div class="hero-tags fade-up delay-3">
+                <span>Свадьбы</span>
+                <span>Юбилеи</span>
+                <span>Выпускные</span>
+                <span>Корпоративы</span>
+                <span>Концерты</span>
+            </div>
+            <div class="hero-actions fade-up delay-4">
+                <a href="#booking" class="btn primary">Проверить свободную дату</a>
+                <a href="https://wa.me/87057568686" class="btn secondary" target="_blank">Написать в WhatsApp</a>
+            </div>
+        </div>
+        
+        <div class="scroll-indicator">
+            <div class="mouse"></div>
+        </div>
+    </section>
+
+    <!-- Trust Block / Stats -->
+    <section class="trust-block">
+        <div class="container">
+            <div class="stats-grid">
+                <div class="stat-card fade-in">
+                    <span class="stat-value">10+</span>
+                    <span class="stat-label">лет опыта</span>
+                </div>
+                <div class="stat-card fade-in">
+                    <span class="stat-value">100+</span>
+                    <span class="stat-label">проведённых событий</span>
+                </div>
+                <div class="stat-card fade-in">
+                    <i data-lucide="star"></i>
+                    <span class="stat-label">артист сцены</span>
+                </div>
+                <div class="stat-card fade-in">
+                    <i data-lucide="mic"></i>
+                    <span class="stat-label">бывший диктор ТВ</span>
+                </div>
+                <div class="stat-card fade-in">
+                    <i data-lucide="tv"></i>
+                    <span class="stat-label">актёр сериала</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about section" id="about">
+        <div class="container">
+            <div class="about-grid">
+                <div class="about-image reveal-left">
+                    <img src="https://images.unsplash.com/photo-1472653431158-6364773b2a56?auto=format&fit=crop&q=80&w=800" alt="Марат Каримов">
+                </div>
+                <div class="about-text reveal-right">
+                    <h2 class="section-title">Марат Нурахматович <span>Каримов</span></h2>
+                    <p>Профессиональный ведущий мероприятий с современным подходом к проведению праздников и концертных программ. Работаю с различными форматами событий.</p>
+                    <p>Легко взаимодействую с аудиторией, уверенно работаю на сцене и поддерживаю динамику программы. В программе — живое общение с гостями, интерактивные элементы и грамотная координация всех частей мероприятия.</p>
+                    <div class="advantages">
+                        <div class="adv-item">
+                            <i data-lucide="zap"></i>
+                            <span>Харизма и живой юмор без пошлости</span>
+                        </div>
+                        <div class="adv-item">
+                            <i data-lucide="users"></i>
+                            <span>Интерактив с гостями</span>
+                        </div>
+                        <div class="adv-item">
+                            <i data-lucide="award"></i>
+                            <span>Сочетание классики и трендов</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Formats Section -->
+    <section class="formats section" id="formats">
+        <div class="container">
+            <h2 class="section-title center">Форматы <span>мероприятий</span></h2>
+            <div class="formats-grid">
+                <div class="format-card fade-in">
+                    <div class="format-icon"><i data-lucide="heart"></i></div>
+                    <h3>Свадьбы</h3>
+                </div>
+                <div class="format-card fade-in">
+                    <div class="format-icon"><i data-lucide="gift"></i></div>
+                    <h3>Юбилеи</h3>
+                </div>
+                <div class="format-card fade-in">
+                    <div class="format-icon"><i data-lucide="cake"></i></div>
+                    <h3>Дни рождения</h3>
+                </div>
+                <div class="format-card fade-in">
+                    <div class="format-icon"><i data-lucide="graduation-cap"></i></div>
+                    <h3>Выпускные</h3>
+                </div>
+                <div class="format-card fade-in">
+                    <div class="format-icon"><i data-lucide="briefcase"></i></div>
+                    <h3>Корпоративы</h3>
+                </div>
+                <div class="format-card fade-in">
+                    <div class="format-icon"><i data-lucide="music"></i></div>
+                    <h3>Концерты</h3>
+                </div>
+                <div class="format-card fade-in">
+                    <div class="format-icon"><i data-lucide="party-popper"></i></div>
+                    <h3>Фестивали</h3>
+                </div>
+                <div class="format-card fade-in">
+                    <div class="format-icon"><i data-lucide="map-pin"></i></div>
+                    <h3>Городские праздники</h3>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Bilingual Section -->
+    <section class="bilingual section bg-dark">
+        <div class="container">
+            <div class="split-layout">
+                <div class="split-text reveal-left">
+                    <h2 class="section-title">Ведение на <span>двух языках</span></h2>
+                    <p>Провожу мероприятия в формате билингвального ведения — на двух языках, создавая комфортную атмосферу для всех гостей. Работая в тандеме с другими ведущими, мы выстраиваем динамичную и живую программу, где каждый чувствует себя вовлечённым независимо от языка общения.</p>
+                    <p>Такой формат особенно подходит для международных, межнациональных и семейных событий, где важно объединить разные культуры и сделать праздник понятным и близким каждому гостю.</p>
+                </div>
+                <div class="split-image reveal-right">
+                    <img src="https://images.unsplash.com/photo-1516280440614-37939bb92881?auto=format&fit=crop&q=80&w=800" alt="Билингвальное ведение">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Ethno Block (Tatar) -->
+    <section class="ethno section" id="ethno">
+        <div class="container">
+            <div class="split-layout reversed">
+                <div class="split-text reveal-right">
+                    <h2 class="section-title">Музыкальный вечер <span>в этно-стиле</span></h2>
+                    <p>Марат Каримов исполняет татарские песни, наполненные глубиной, искренностью и национальным колоритом.</p>
+                    <p>Выступление возможно как сольно, так и в дуэте с супругой «Гаилә мелодиясы», где два голоса создают особую атмосферу живого исполнения.</p>
+                    <ul class="ethno-list">
+                        <li>Национальные праздники</li>
+                        <li>Семейные торжества</li>
+                        <li>Культурные мероприятия</li>
+                    </ul>
+                </div>
+                <div class="split-image reveal-left">
+                    <img src="https://images.unsplash.com/photo-1514525253361-b83f85dfd058?auto=format&fit=crop&q=80&w=800" alt="Дуэт Гаилә мелодиясы">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Additional Services -->
+    <section class="services section bg-dark" id="services">
+        <div class="container">
+            <h2 class="section-title center">Дополнительные <span>услуги</span></h2>
+            <div class="services-grid">
+                <div class="service-item fade-in">
+                    <i data-lucide="disc"></i>
+                    <h3>Дискотека</h3>
+                </div>
+                <div class="service-item fade-in">
+                    <i data-lucide="smartphone"></i>
+                    <h3>Мобилограф</h3>
+                </div>
+                <div class="service-item fade-in">
+                    <i data-lucide="mic-2"></i>
+                    <h3>Вокал</h3>
+                </div>
+                <div class="service-item fade-in">
+                    <i data-lucide="sparkles"></i>
+                    <h3>Шоу-программы</h3>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Price Section -->
+    <section class="prices section">
+        <div class="container">
+            <h2 class="section-title center">Услуги и <span>пакеты</span></h2>
+            <div class="price-grid">
+                <!-- Prices will be loaded from images as requested -->
+                <div class="price-placeholder fade-in">
+                    <i data-lucide="image"></i>
+                    <p>Здесь будут ваши прайс-листы</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Equipment Rental -->
+    <section class="equipment section bg-dark">
+        <div class="container">
+            <h2 class="section-title center">Аренда <span>оборудования</span></h2>
+            <div class="equip-grid">
+                <div class="equip-card">
+                    <h3>Звуковая аппаратура</h3>
+                    <p>Комплект высокого качества: колонки и пульт управления</p>
+                    <div class="price-tag">25 000 тг</div>
+                    <ul class="equip-details">
+                        <li>2 микрофона: +10 000 тг</li>
+                        <li>Транспортные расходы отдельно</li>
+                    </ul>
+                </div>
+                <div class="equip-card">
+                    <h3>Визуальные решения</h3>
+                    <ul class="equip-list">
+                        <li>Проектор + экран</li>
+                        <li>Проектор + экран + колонка</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Show Effects -->
+    <section class="effects section">
+        <div class="container">
+            <h2 class="section-title center">Спецэффекты</h2>
+            <div class="effects-grid">
+                <div class="effect-item">Дым (полупроф)</div>
+                <div class="effect-item">Дым (профессиональный)</div>
+                <div class="effect-item">Холодные фонтаны</div>
+                <div class="effect-item">Летающие бабочки <span class="badge">TREND</span></div>
+            </div>
+            <div class="center-btn">
+                <a href="https://www.instagram.com/hol.fon.sko?igsh=ZGVidGdqOTJiM3Fn" class="btn primary" target="_blank">Посмотреть примеры эффектов</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery -->
+    <section class="gallery section bg-dark" id="gallery">
+        <div class="container">
+            <h2 class="section-title center">Галерея <span>работ</span></h2>
+            <div class="gallery-tabs">
+                <button class="tab-btn active" data-filter="events">Банькеты / Мероприятия</button>
+                <button class="tab-btn" data-filter="concerts">Концерты / Сцена</button>
+            </div>
+            <div class="gallery-grid">
+                <!-- Images will be populated here -->
+                <div class="gallery-item-placeholder">
+                    <i data-lucide="camera"></i>
+                    <span>Ожидание ваших фото и видео</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Reviews -->
+    <section class="reviews section" id="reviews">
+        <div class="container">
+            <h2 class="section-title center">Отзывы <span>клиентов</span></h2>
+            <p class="subtitle center">Реальные эмоции и впечатления гостей после мероприятий</p>
+            <div class="reviews-grid">
+                <!-- 8 review screenshots placeholders -->
+                <div class="review-placeholder fade-in"></div>
+                <div class="review-placeholder fade-in"></div>
+                <div class="review-placeholder fade-in"></div>
+                <div class="review-placeholder fade-in"></div>
+                <div class="review-placeholder fade-in"></div>
+                <div class="review-placeholder fade-in"></div>
+                <div class="review-placeholder fade-in"></div>
+                <div class="review-placeholder fade-in"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="faq section bg-dark">
+        <div class="container">
+            <h2 class="section-title center">Частые вопросы</h2>
+            <div class="accordion">
+                <div class="accordion-item">
+                    <div class="accordion-header">
+                        <span>Сколько стоит ведущий?</span>
+                        <i data-lucide="chevron-down"></i>
+                    </div>
+                    <div class="accordion-content">
+                        <p>Цена зависит от формата мероприятия, локации, трансфера, количества гостей и других индивидуальных условий.</p>
+                    </div>
+                </div>
+                <div class="accordion-item">
+                    <div class="accordion-header">
+                        <span>Сколько длится программа?</span>
+                        <i data-lucide="chevron-down"></i>
+                    </div>
+                    <div class="accordion-content">
+                        <p>Длительность программы подбирается индивидуально под ваши задачи.</p>
+                    </div>
+                </div>
+                <div class="accordion-item">
+                    <div class="accordion-header">
+                        <span>Можно ли изменить сценарий?</span>
+                        <i data-lucide="chevron-down"></i>
+                    </div>
+                    <div class="accordion-content">
+                        <p>Да, сценарий обязательно корректируется под ваши пожелания.</p>
+                    </div>
+                </div>
+                <div class="accordion-item">
+                    <div class="accordion-header">
+                        <span>Работаете ли с DJ?</span>
+                        <i data-lucide="chevron-down"></i>
+                    </div>
+                    <div class="accordion-content">
+                        <p>Да, работа ведётся в профессиональной связке с DJ.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Geography -->
+    <section class="geography section">
+        <div class="container">
+            <div class="geo-content fade-in">
+                <h2 class="section-title">География <span>работы</span></h2>
+                <p>Марат Каримов проводит мероприятия по всему Казахстану и приграничным регионам России. Готов выезжать на события любого масштаба — от камерных семейных праздников до крупных корпоративов и торжеств.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Booking Form -->
+    <section class="booking section bg-dark" id="booking">
+        <div class="container">
+            <div class="booking-grid">
+                <div class="booking-info">
+                    <h2 class="section-title">Проверить <span>свободную дату</span></h2>
+                    <p>Оставьте заявку, и я свяжусь с вами в ближайшее время для обсуждения деталей вашего события.</p>
+                    <div class="direct-contacts">
+                        <a href="tel:87057568686" class="contact-link"><i data-lucide="phone"></i> 8 705 756 86 86</a>
+                        <a href="mailto:mar-karimov@mail.ru" class="contact-link"><i data-lucide="mail"></i> mar-karimov@mail.ru</a>
+                    </div>
+                </div>
+                <div class="booking-form">
+                    <form id="leadForm">
+                        <div class="form-row">
+                            <input type="text" placeholder="Дата мероприятия" required>
+                            <input type="text" placeholder="Город / Локация" required>
+                        </div>
+                        <div class="form-row">
+                            <input type="number" placeholder="Количество гостей" required>
+                            <select required>
+                                <option value="" disabled selected>Тип мероприятия</option>
+                                <option>Свадьба</option>
+                                <option>Юбилей</option>
+                                <option>Корпоратив</option>
+                                <option>Концерт</option>
+                                <option>Другое</option>
+                            </select>
+                        </div>
+                        <input type="text" placeholder="Ваше имя" required>
+                        <input type="tel" placeholder="Ваш телефон" required>
+                        <button type="submit" class="btn primary full">Отправить заявку</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">МАРАТ<span>КАРИМОВ</span></div>
+                <div class="footer-copy">&copy; 2024 Каримов Марат Нурахматович. Все права защищены.</div>
+                <div class="footer-socials">
+                    <a href="https://wa.me/87057568686" target="_blank"><i data-lucide="message-circle"></i></a>
+                    <a href="https://www.instagram.com/karimov__marat" target="_blank"><i data-lucide="instagram"></i></a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="main.js"></script>
+</body>
+</html>
